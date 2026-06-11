@@ -1,0 +1,21 @@
+[
+  {
+    "username": "jdoe",
+    "name": "John Doe",
+    "age": 28,
+    "accounts": [
+      "jdoe",
+      "john"
+    ]
+  },
+  {
+    "username": "jlee",
+    "name": "John Lee",
+    "age": 31,
+    "accounts": [
+      "jlee",
+      "john_lee",
+      "lee"
+    ]
+  }
+]
